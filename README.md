@@ -19,6 +19,8 @@
 - 🚀 [Taro Disease Detection](https://github.com/Owusu-Bonsu-Frederick/taro.git)
 - [Demand Forcasting for Pharmacy](https://github.com/Owusu-Bonsu-Frederick/Demand-Forecasting-for-Pharmacy.git)
 - [Energy Consumption Calculator/Predictor](https://github.com/Owusu-Bonsu-Frederick/smart-energy-ghana.git) (https://github.com/Owusu-Bonsu-Frederick/smart_energy.git)
+- [Maternal Health DSS](https://github.com/Owusu-Bonsu-Frederick/Maternal-Health-DSS.git)
+  
 
 📫 Let’s connect:  
  
