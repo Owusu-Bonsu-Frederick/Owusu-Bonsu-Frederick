@@ -39,9 +39,9 @@ My work brings together software engineering, technical leadership, and research
 
 ## GitHub activity
 
-![Public repository statistics and top primary languages](assets/github-stats.svg)
+![Engineering activity: 713 contributions in the last year; GitHub activity overview shows 82% commits, 16% pull requests and 2% code review; 99 private contributions in December and four achievement types](assets/github-stats.svg)
 
-*Snapshot covers public, non-fork repositories owned by me, excluding this profile repository and disabled repositories. Languages are counted by each repository's primary language, not by proficiency or lines of code. Private and organisation-owned repositories are excluded.*
+*Snapshot of my public GitHub contribution calendar and activity overview, observed on 29 December 2026. Contributions include personal and organisation-owned repositories where GitHub displays activity, with private contributions anonymised. Percentages are those reported by GitHub, not estimates of individual contribution counts. This is a dated snapshot, not a live counter.*
 
 For contributions, see the [GitHub contribution calendar](https://github.com/Owusu-Bonsu-Frederick#contributions).
 
