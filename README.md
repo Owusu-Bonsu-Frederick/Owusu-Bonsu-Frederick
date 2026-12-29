@@ -1,33 +1,50 @@
-# 👋 Hi, I’m Frederick  
+<h1 align="center">Frederick Owusu Bonsu</h1>
+<p align="center"><strong>Software Engineer · CTO &amp; Co-founder · Applied AI</strong></p>
+<p align="center">Ghana &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/frederick-owusu-bonsu-bb6a1224b/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:owusubonsufrederick@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://github.com/Owusu-Bonsu-Frederick/personal_site">Portfolio source</a></p>
 
-🎓 BSc Computer Science Graduate | 💻 Aspiring Software Engineer / AI Enthusiast | 👨‍💻 CTO COLTEK TECHNOLOGIES
+## About
 
-🌱 Currently working on:  
-- 🤖 Tomato Disease Detection (CNN, Python)  
-- 📱 Mobile & Web Applications  
+I'm a Computer Science graduate and CTO & co-founder of COLTEK Technologies. I design and build software with a focus on dependable backend systems, practical user experiences, and applied artificial intelligence.
 
-🔧 Tech Stack:  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+My work brings together software engineering, technical leadership, and research. I'm particularly interested in how thoughtful architecture, security, and rigorous evaluation can turn ideas into reliable products.
 
-📌 Featured Projects:  
-- 🌿 [Tomato Disease Detection](https://github.com/Owusu-Bonsu-Frederick/tomato-disease-detection)  
-- 🚀 [Taro Disease Detection](https://github.com/Owusu-Bonsu-Frederick/taro.git)
-- [Demand Forcasting for Pharmacy](https://github.com/Owusu-Bonsu-Frederick/Demand-Forecasting-for-Pharmacy.git)
-- [Energy Consumption Calculator/Predictor](https://github.com/Owusu-Bonsu-Frederick/smart-energy-ghana.git) (https://github.com/Owusu-Bonsu-Frederick/smart_energy.git)
-- [Maternal Health DSS](https://github.com/Owusu-Bonsu-Frederick/Maternal-Health-DSS.git)
-  
+## Areas of focus
 
-📫 Let’s connect:  
- 
-[![Gmail](https://img.shields.io/badge/Email-red?style=flat&logo=gmail&logoColor=white)](mailto:owusubonsufrederick@gmail.com)
+| Software engineering | Applied AI & research |
+| :--- | :--- |
+| Backend engineering and API design | Machine learning and computer vision |
+| SaaS architecture and full-stack development | Intelligent decision-support systems |
+| Database design, security and reliability | Model evaluation and efficient learning systems |
+| Technical leadership and engineering quality | Practical, human-centred AI |
+
+## Technical toolkit
+
+| | Technologies |
+| :--- | :--- |
+| Languages | Python · TypeScript · JavaScript · SQL · Dart |
+| Backend | Django · FastAPI · NestJS · REST APIs · WebSockets |
+| Frontend & mobile | React · Next.js · Flutter · HTML · CSS |
+| Data & infrastructure | PostgreSQL · Redis · Git · GitHub Actions |
+| AI & machine learning | PyTorch · TensorFlow · Keras · scikit-learn |
+
+## Selected public projects
+
+| Project | Focus |
+| :--- | :--- |
+| [FinTrack](https://github.com/Owusu-Bonsu-Frederick/fintrack) | Personal finance application |
+| [SkyVault](https://github.com/Owusu-Bonsu-Frederick/skyvault) | Weather application |
+| [Ivory & Palm](https://github.com/Owusu-Bonsu-Frederick/ivory-and-palm) | Web design and frontend development |
+| [Aura Shop](https://github.com/Owusu-Bonsu-Frederick/aura-shop) | E-commerce interface |
+| [Speech Recognition Prototype](https://github.com/Owusu-Bonsu-Frederick/speech-recognition-trial-1) | Offline speech recognition experiment using Vosk |
+
+## GitHub activity
+
+![Public repository statistics and top primary languages](assets/github-stats.svg)
+
+*Snapshot covers public, non-fork repositories owned by me, excluding this profile repository and disabled repositories. Languages are counted by each repository's primary language, not by proficiency or lines of code. Private and organisation-owned repositories are excluded.*
+
+For contributions, see the [GitHub contribution calendar](https://github.com/Owusu-Bonsu-Frederick#contributions).
 
 ---
 
-📊 GitHub Stats:  
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Owusu-Bonsu-Frederick&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Owusu-Bonsu-Frederick&layout=compact&theme=tokyonight)
+I'm interested in building meaningful software, collaborating on technical projects, and exploring research opportunities in software engineering and applied AI.
