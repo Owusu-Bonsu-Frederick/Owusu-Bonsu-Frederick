@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img" aria-labelledby="title desc">
-  <title id="title">Engineering activity across repositories and organisations</title>
-  <desc id="desc">713 contributions in the last year. GitHub activity overview: 82 percent commits, 16 percent pull requests, 2 percent code review, 0 percent issues. 99 private contributions in December 2026 through December 29. Four distinct achievement types. Observed December 29, 2026.</desc>
+  <title id="title">2026 engineering activity across repositories and organisations</title>
+  <desc id="desc">751 contributions in calendar year 2026. GitHub activity overview: 81 percent commits, 17 percent pull requests, 2 percent code review, 0 percent issues. 136 private contributions in December 2026. Four distinct achievement types, including Pull Shark x3. Verified January 1, 2027.</desc>
   <rect x="1" y="1" width="758" height="358" rx="16" fill="#0f172a" stroke="#334155"/>
   <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-    <text x="28" y="40" fill="#f8fafc" font-size="24" font-weight="700">Engineering activity</text>
+    <text x="28" y="40" fill="#f8fafc" font-size="24" font-weight="700">2026 engineering activity</text>
     <text x="28" y="63" fill="#94a3b8" font-size="13">PERSONAL &amp; ORGANISATIONAL CONTRIBUTIONS · GITHUB PROFILE</text>
     <rect x="28" y="84" width="228" height="108" rx="10" fill="#1e293b"/>
     <rect x="266" y="84" width="228" height="108" rx="10" fill="#1e293b"/>
     <rect x="504" y="84" width="228" height="108" rx="10" fill="#1e293b"/>
     <text x="44" y="105" fill="#94a3b8" font-size="12" font-weight="600">CONTRIBUTIONS</text>
-    <text x="44" y="147" fill="#7dd3fc" font-size="38" font-weight="700">713</text>
-    <text x="44" y="174" fill="#e2e8f0" font-size="13">In the last year</text>
+    <text x="44" y="147" fill="#7dd3fc" font-size="38" font-weight="700">751</text>
+    <text x="44" y="174" fill="#e2e8f0" font-size="13">Jan 1–Dec 31, 2026</text>
     <text x="282" y="105" fill="#94a3b8" font-size="12" font-weight="600">PRIVATE ACTIVITY</text>
-    <text x="282" y="147" fill="#7dd3fc" font-size="38" font-weight="700">99</text>
-    <text x="282" y="174" fill="#e2e8f0" font-size="13">Dec 1–29, 2026</text>
+    <text x="282" y="147" fill="#7dd3fc" font-size="38" font-weight="700">136</text>
+    <text x="282" y="174" fill="#e2e8f0" font-size="13">Dec 1–31, 2026</text>
     <text x="520" y="105" fill="#94a3b8" font-size="12" font-weight="600">ACHIEVEMENTS</text>
     <text x="520" y="147" fill="#7dd3fc" font-size="38" font-weight="700">4</text>
-    <text x="520" y="174" fill="#e2e8f0" font-size="13">Distinct achievement types</text>
+    <text x="520" y="174" fill="#e2e8f0" font-size="13">Types · Pull Shark ×3</text>
     <text x="28" y="226" fill="#f8fafc" font-size="16" font-weight="600">Activity breakdown</text>
     <clipPath id="bar"><rect x="28" y="240" width="704" height="14" rx="7"/></clipPath>
     <g clip-path="url(#bar)">
-      <rect x="28" y="240" width="577.28" height="14" fill="#38bdf8"/>
-      <rect x="605.28" y="240" width="112.64" height="14" fill="#818cf8"/>
+      <rect x="28" y="240" width="570.24" height="14" fill="#38bdf8"/>
+      <rect x="598.24" y="240" width="119.68" height="14" fill="#818cf8"/>
       <rect x="717.92" y="240" width="14.08" height="14" fill="#2dd4bf"/>
     </g>
     <circle cx="34" cy="279" r="5" fill="#38bdf8"/>
-    <text x="47" y="284" font-size="13" fill="#e2e8f0">Commits <tspan font-weight="700">82%</tspan></text>
+    <text x="47" y="284" font-size="13" fill="#e2e8f0">Commits <tspan font-weight="700">81%</tspan></text>
     <circle cx="224" cy="279" r="5" fill="#818cf8"/>
-    <text x="237" y="284" font-size="13" fill="#e2e8f0">Pull requests <tspan font-weight="700">16%</tspan></text>
+    <text x="237" y="284" font-size="13" fill="#e2e8f0">Pull requests <tspan font-weight="700">17%</tspan></text>
     <circle cx="414" cy="279" r="5" fill="#2dd4bf"/>
     <text x="427" y="284" font-size="13" fill="#e2e8f0">Code review <tspan font-weight="700">2%</tspan></text>
     <circle cx="604" cy="279" r="5" fill="#64748b"/>
     <text x="617" y="284" font-size="13" fill="#e2e8f0">Issues <tspan font-weight="700">0%</tspan></text>
     <line x1="28" y1="306" x2="732" y2="306" stroke="#334155"/>
-    <text x="28" y="329" fill="#94a3b8" font-size="12">Snapshot: 29 December 2026 UTC · GitHub contribution calendar and activity overview</text>
+    <text x="28" y="329" fill="#94a3b8" font-size="12">Calendar year 2026 · Verified 1 January 2027 UTC · GitHub profile</text>
     <text x="28" y="345" fill="#94a3b8" font-size="11">Private activity is anonymised. Percentages are reported by GitHub.</text>
   </g>
 </svg>

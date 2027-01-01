@@ -39,9 +39,9 @@ My work brings together software engineering, technical leadership, and research
 
 ## GitHub activity
 
-![Engineering activity: 713 contributions in the last year; GitHub activity overview shows 82% commits, 16% pull requests and 2% code review; 99 private contributions in December and four achievement types](assets/github-stats.svg)
+![2026 engineering activity: 751 contributions; GitHub activity overview shows 81% commits, 17% pull requests and 2% code review; 136 private contributions in December; four achievement types, including Pull Shark x3](assets/github-stats.svg)
 
-*Snapshot of my public GitHub contribution calendar and activity overview, observed on 29 December 2026. Contributions include personal and organisation-owned repositories where GitHub displays activity, with private contributions anonymised. Percentages are those reported by GitHub, not estimates of individual contribution counts. This is a dated snapshot, not a live counter.*
+*Calendar-year 2026 snapshot of my public GitHub contribution calendar and activity overview, verified on 1 January 2027. Contributions include personal and organisation-owned repositories where GitHub displays activity, with private contributions anonymised. Percentages are those reported by GitHub, not estimates of individual contribution counts. This is a dated snapshot, not a live counter.*
 
 For contributions, see the [GitHub contribution calendar](https://github.com/Owusu-Bonsu-Frederick#contributions).
 
